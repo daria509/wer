@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="14b4ee7dc754481393c8cd9c35db11d9" Name="Diagram1">
+        <EntityTypeShape EntityType="demo3Model.sysdiagrams" Width="1.5" PointX="5.75" PointY="5.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="demo3Model.Единицы_измерения" Width="1.5" PointX="0.75" PointY="2.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="demo3Model.Заказы" Width="1.5" PointX="3" PointY="15.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="demo3Model.Категории_товаров" Width="1.5" PointX="0.75" PointY="5.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="demo3Model.Пользователи" Width="1.5" PointX="0.75" PointY="13.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="demo3Model.Поставщики" Width="1.5" PointX="0.75" PointY="7.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="demo3Model.Производители" Width="1.5" PointX="0.75" PointY="10.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="demo3Model.Пункты_выдачи" Width="1.5" PointX="0.75" PointY="16.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="demo3Model.Роли_пользователей" Width="1.5" PointX="1.5" PointY="19.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="demo3Model.Состав_заказа" Width="1.5" PointX="5.25" PointY="2.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="demo3Model.Статусы_заказов" Width="1.5" PointX="0.75" PointY="22.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="demo3Model.Товары" Width="1.5" PointX="3" PointY="1" IsExpanded="true" />
+        <AssociationConnector Association="demo3Model.FK__Товары__Единица___4CA06362" ManuallyRouted="false" />
+        <AssociationConnector Association="demo3Model.FK__Заказы__Авторизо__412EB0B6" ManuallyRouted="false" />
+        <AssociationConnector Association="demo3Model.FK__Заказы__Пункт_вы__403A8C7D" ManuallyRouted="false" />
+        <AssociationConnector Association="demo3Model.FK__Заказы__Статус_з__4222D4EF" ManuallyRouted="false" />
+        <AssociationConnector Association="demo3Model.FK__Состав_за__id_за__534D60F1" ManuallyRouted="false" />
+        <AssociationConnector Association="demo3Model.FK__Товары__Категори__4F7CD00D" ManuallyRouted="false" />
+        <AssociationConnector Association="demo3Model.FK__Пользоват__id_ро__3D5E1FD2" ManuallyRouted="false" />
+        <AssociationConnector Association="demo3Model.FK__Товары__Поставщи__4D94879B" ManuallyRouted="false" />
+        <AssociationConnector Association="demo3Model.FK__Товары__Производ__4E88ABD4" ManuallyRouted="false" />
+        <AssociationConnector Association="demo3Model.FK__Состав_за__id_то__52593CB8" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

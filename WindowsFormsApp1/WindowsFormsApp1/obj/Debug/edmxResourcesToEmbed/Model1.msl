@@ -1,0 +1,129 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+  <EntityContainerMapping StorageEntityContainer="Хранилище demo3ModelContainer" CdmEntityContainer="demo3Entities">
+    <EntitySetMapping Name="sysdiagrams">
+      <EntityTypeMapping TypeName="demo3Model.sysdiagrams">
+        <MappingFragment StoreEntitySet="sysdiagrams">
+          <ScalarProperty Name="name" ColumnName="name" />
+          <ScalarProperty Name="principal_id" ColumnName="principal_id" />
+          <ScalarProperty Name="diagram_id" ColumnName="diagram_id" />
+          <ScalarProperty Name="version" ColumnName="version" />
+          <ScalarProperty Name="definition" ColumnName="definition" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Единицы_измерения">
+      <EntityTypeMapping TypeName="demo3Model.Единицы_измерения">
+        <MappingFragment StoreEntitySet="Единицы_измерения">
+          <ScalarProperty Name="id_единицы" ColumnName="id_единицы" />
+          <ScalarProperty Name="Единица_измерения" ColumnName="Единица_измерения" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Заказы">
+      <EntityTypeMapping TypeName="demo3Model.Заказы">
+        <MappingFragment StoreEntitySet="Заказы">
+          <ScalarProperty Name="id_заказа" ColumnName="id_заказа" />
+          <ScalarProperty Name="Дата_заказа" ColumnName="Дата_заказа" />
+          <ScalarProperty Name="Дата_доставки" ColumnName="Дата_доставки" />
+          <ScalarProperty Name="Пункт_выдачи" ColumnName="Пункт_выдачи" />
+          <ScalarProperty Name="Авторизованный_клиент" ColumnName="Авторизованный_клиент" />
+          <ScalarProperty Name="Код_для_получения" ColumnName="Код_для_получения" />
+          <ScalarProperty Name="Статус_заказа" ColumnName="Статус_заказа" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Категории_товаров">
+      <EntityTypeMapping TypeName="demo3Model.Категории_товаров">
+        <MappingFragment StoreEntitySet="Категории_товаров">
+          <ScalarProperty Name="id_категории" ColumnName="id_категории" />
+          <ScalarProperty Name="Категория_товаров" ColumnName="Категория_товаров" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Пользователи">
+      <EntityTypeMapping TypeName="demo3Model.Пользователи">
+        <MappingFragment StoreEntitySet="Пользователи">
+          <ScalarProperty Name="id_пользователя" ColumnName="id_пользователя" />
+          <ScalarProperty Name="id_роли" ColumnName="id_роли" />
+          <ScalarProperty Name="Фамилия" ColumnName="Фамилия" />
+          <ScalarProperty Name="Имя" ColumnName="Имя" />
+          <ScalarProperty Name="Отчество" ColumnName="Отчество" />
+          <ScalarProperty Name="Логин" ColumnName="Логин" />
+          <ScalarProperty Name="Пароль" ColumnName="Пароль" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Поставщики">
+      <EntityTypeMapping TypeName="demo3Model.Поставщики">
+        <MappingFragment StoreEntitySet="Поставщики">
+          <ScalarProperty Name="id_поставщика" ColumnName="id_поставщика" />
+          <ScalarProperty Name="Поставщик" ColumnName="Поставщик" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Производители">
+      <EntityTypeMapping TypeName="demo3Model.Производители">
+        <MappingFragment StoreEntitySet="Производители">
+          <ScalarProperty Name="id_производителя" ColumnName="id_производителя" />
+          <ScalarProperty Name="Производитель" ColumnName="Производитель" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Пункты_выдачи">
+      <EntityTypeMapping TypeName="demo3Model.Пункты_выдачи">
+        <MappingFragment StoreEntitySet="Пункты_выдачи">
+          <ScalarProperty Name="id_пункта" ColumnName="id_пункта" />
+          <ScalarProperty Name="Индекс" ColumnName="Индекс" />
+          <ScalarProperty Name="Город" ColumnName="Город" />
+          <ScalarProperty Name="Улица" ColumnName="Улица" />
+          <ScalarProperty Name="Дом" ColumnName="Дом" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Роли_пользователей">
+      <EntityTypeMapping TypeName="demo3Model.Роли_пользователей">
+        <MappingFragment StoreEntitySet="Роли_пользователей">
+          <ScalarProperty Name="id_роли" ColumnName="id_роли" />
+          <ScalarProperty Name="Роль_пользователя" ColumnName="Роль_пользователя" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Состав_заказа">
+      <EntityTypeMapping TypeName="demo3Model.Состав_заказа">
+        <MappingFragment StoreEntitySet="Состав_заказа">
+          <ScalarProperty Name="id_состава" ColumnName="id_состава" />
+          <ScalarProperty Name="id_товара" ColumnName="id_товара" />
+          <ScalarProperty Name="id_заказа" ColumnName="id_заказа" />
+          <ScalarProperty Name="Количество" ColumnName="Количество" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Статусы_заказов">
+      <EntityTypeMapping TypeName="demo3Model.Статусы_заказов">
+        <MappingFragment StoreEntitySet="Статусы_заказов">
+          <ScalarProperty Name="id_статуса" ColumnName="id_статуса" />
+          <ScalarProperty Name="Статус_заказа" ColumnName="Статус_заказа" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Товары">
+      <EntityTypeMapping TypeName="demo3Model.Товары">
+        <MappingFragment StoreEntitySet="Товары">
+          <ScalarProperty Name="id_товара" ColumnName="id_товара" />
+          <ScalarProperty Name="Артикул" ColumnName="Артикул" />
+          <ScalarProperty Name="Наименование_товара" ColumnName="Наименование_товара" />
+          <ScalarProperty Name="Единица_измерения" ColumnName="Единица_измерения" />
+          <ScalarProperty Name="Цена" ColumnName="Цена" />
+          <ScalarProperty Name="Поставщик" ColumnName="Поставщик" />
+          <ScalarProperty Name="Производитель" ColumnName="Производитель" />
+          <ScalarProperty Name="Категория_товара" ColumnName="Категория_товара" />
+          <ScalarProperty Name="Действующая_скидка" ColumnName="Действующая_скидка" />
+          <ScalarProperty Name="Количество_на_складе" ColumnName="Количество_на_складе" />
+          <ScalarProperty Name="Описание_товара" ColumnName="Описание_товара" />
+          <ScalarProperty Name="Фото" ColumnName="Фото" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+  </EntityContainerMapping>
+</Mapping>
